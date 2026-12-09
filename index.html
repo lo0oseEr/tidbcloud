@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Employee Management System</h1>
+
+<div class="card">
+
+<input type="number" id="eid" placeholder="Employee ID">
+
+<input type="text" id="name" placeholder="Employee Name">
+
+<input type="number" id="age" placeholder="Age">
+
+<input type="number" id="salary" placeholder="Salary">
+
+<input type="text" id="design" placeholder="Designation">
+
+<div class="buttons">
+<button onclick="addEmployee()">Add</button>
+<button onclick="updateEmployee()">Update</button>
+<button onclick="deleteEmployee()">Delete</button>
+<button onclick="loadEmployees()">Refresh</button>
+</div>
+
+</div>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Age</th>
+<th>Salary</th>
+<th>Designation</th>
+</tr>
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
